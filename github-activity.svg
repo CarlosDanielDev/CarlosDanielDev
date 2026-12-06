@@ -17,34 +17,34 @@
 </style>
 <rect x="0.5" y="0.5" width="759" height="229" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="44" y="34" class="title">Contribution Activity</text>
-<text x="44" y="50" class="sub">11,825 contributions in the last 12 months</text>
+<text x="44" y="50" class="sub">12,151 contributions in the last 12 months</text>
 <line x1="44" y1="96" x2="736" y2="96" stroke="#30363d" stroke-opacity="0.5"/>
 <line x1="44" y1="127" x2="736" y2="127" stroke="#30363d" stroke-opacity="0.5"/>
 <line x1="44" y1="158" x2="736" y2="158" stroke="#30363d" stroke-opacity="0.5"/>
-<path d="M 44.0 188.8 C 54.5 188.1 85.9 189.9 106.9 184.8 C 127.9 179.6 148.8 171.1 169.8 157.9 C 190.8 144.6 211.8 120.0 232.7 105.3 C 253.7 90.6 274.7 67.8 295.6 69.6 C 316.6 71.5 337.6 105.2 358.5 116.6 C 379.5 128.0 400.5 133.2 421.5 137.9 C 442.4 142.6 463.4 150.9 484.4 144.8 C 505.3 138.6 526.3 108.8 547.3 101.1 C 568.2 93.3 589.2 104.5 610.2 98.4 C 631.2 92.2 652.1 69.3 673.1 64.0 C 694.1 58.7 725.5 65.9 736.0 66.3 L 736.0 190.0 L 44.0 190.0 Z" fill="url(#area)"/>
-<path d="M 44.0 188.8 C 54.5 188.1 85.9 189.9 106.9 184.8 C 127.9 179.6 148.8 171.1 169.8 157.9 C 190.8 144.6 211.8 120.0 232.7 105.3 C 253.7 90.6 274.7 67.8 295.6 69.6 C 316.6 71.5 337.6 105.2 358.5 116.6 C 379.5 128.0 400.5 133.2 421.5 137.9 C 442.4 142.6 463.4 150.9 484.4 144.8 C 505.3 138.6 526.3 108.8 547.3 101.1 C 568.2 93.3 589.2 104.5 610.2 98.4 C 631.2 92.2 652.1 69.3 673.1 64.0 C 694.1 58.7 725.5 65.9 736.0 66.3" fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round"/>
-<circle cx="44.0" cy="188.8" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="106.9" cy="184.8" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="169.8" cy="157.9" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="232.7" cy="105.3" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="295.6" cy="69.6" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="358.5" cy="116.6" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="421.5" cy="137.9" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="484.4" cy="144.8" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="547.3" cy="101.1" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="610.2" cy="98.4" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<path d="M 44.0 184.9 C 54.5 180.5 85.9 171.6 106.9 158.6 C 127.9 145.7 148.8 121.7 169.8 107.3 C 190.8 92.9 211.8 70.7 232.7 72.5 C 253.7 74.3 274.7 107.2 295.6 118.3 C 316.6 129.4 337.6 134.6 358.5 139.2 C 379.5 143.8 400.5 151.9 421.5 145.9 C 442.4 139.9 463.4 110.7 484.4 103.2 C 505.3 95.6 526.3 106.6 547.3 100.5 C 568.2 94.5 589.2 73.1 610.2 67.0 C 631.2 60.9 652.1 46.6 673.1 64.0 C 694.1 81.4 725.5 153.4 736.0 171.3 L 736.0 190.0 L 44.0 190.0 Z" fill="url(#area)"/>
+<path d="M 44.0 184.9 C 54.5 180.5 85.9 171.6 106.9 158.6 C 127.9 145.7 148.8 121.7 169.8 107.3 C 190.8 92.9 211.8 70.7 232.7 72.5 C 253.7 74.3 274.7 107.2 295.6 118.3 C 316.6 129.4 337.6 134.6 358.5 139.2 C 379.5 143.8 400.5 151.9 421.5 145.9 C 442.4 139.9 463.4 110.7 484.4 103.2 C 505.3 95.6 526.3 106.6 547.3 100.5 C 568.2 94.5 589.2 73.1 610.2 67.0 C 631.2 60.9 652.1 46.6 673.1 64.0 C 694.1 81.4 725.5 153.4 736.0 171.3" fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="44.0" cy="184.9" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="106.9" cy="158.6" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="169.8" cy="107.3" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="232.7" cy="72.5" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="295.6" cy="118.3" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="358.5" cy="139.2" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="421.5" cy="145.9" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="484.4" cy="103.2" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="547.3" cy="100.5" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<circle cx="610.2" cy="67.0" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
 <circle cx="673.1" cy="64.0" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<circle cx="736.0" cy="66.3" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
-<text x="44.0" y="214" class="ax">Dec</text>
-<text x="106.9" y="214" class="ax">Jan</text>
-<text x="169.8" y="214" class="ax">Feb</text>
-<text x="232.7" y="214" class="ax">Mar</text>
-<text x="295.6" y="214" class="ax">Apr</text>
-<text x="358.5" y="214" class="ax">May</text>
-<text x="421.5" y="214" class="ax">Jun</text>
-<text x="484.4" y="214" class="ax">Jul</text>
-<text x="547.3" y="214" class="ax">Aug</text>
-<text x="610.2" y="214" class="ax">Sep</text>
-<text x="673.1" y="214" class="ax">Oct</text>
-<text x="736.0" y="214" class="ax">Nov</text>
+<circle cx="736.0" cy="171.3" r="2.5" fill="#0d1117" stroke="#70A5FD" stroke-width="1.5"/>
+<text x="44.0" y="214" class="ax">Jan</text>
+<text x="106.9" y="214" class="ax">Feb</text>
+<text x="169.8" y="214" class="ax">Mar</text>
+<text x="232.7" y="214" class="ax">Apr</text>
+<text x="295.6" y="214" class="ax">May</text>
+<text x="358.5" y="214" class="ax">Jun</text>
+<text x="421.5" y="214" class="ax">Jul</text>
+<text x="484.4" y="214" class="ax">Aug</text>
+<text x="547.3" y="214" class="ax">Sep</text>
+<text x="610.2" y="214" class="ax">Oct</text>
+<text x="673.1" y="214" class="ax">Nov</text>
+<text x="736.0" y="214" class="ax">Dec</text>
 </svg>
