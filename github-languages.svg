@@ -16,22 +16,22 @@
 <text x="28" y="58" class="t">Most Used Languages</text>
 <text x="28" y="76" class="sub">across all repos (public + private, excl. forks)</text>
 <g transform="translate(28, 64)">
-  <rect x="0.0" y="0" width="459.0" height="14" rx="7 0 0 7" fill="#DEA584"/>
-  <rect x="459.0" y="0" width="117.3" height="14" rx="0" fill="#F1E05A"/>
-  <rect x="576.3" y="0" width="42.1" height="14" rx="0" fill="#3572A5"/>
-  <rect x="618.3" y="0" width="28.2" height="14" rx="0" fill="#00ADD8"/>
-  <rect x="646.6" y="0" width="27.1" height="14" rx="0" fill="#3178C6"/>
-  <rect x="673.6" y="0" width="8.6" height="14" rx="0" fill="#F05138"/>
-  <rect x="682.3" y="0" width="5.1" height="14" rx="0" fill="#F34B7D"/>
-  <rect x="687.4" y="0" width="4.6" height="14" rx="0 7 7 0" fill="#B07219"/>
+  <rect x="0.0" y="0" width="451.9" height="14" rx="7 0 0 7" fill="#DEA584"/>
+  <rect x="451.9" y="0" width="115.9" height="14" rx="0" fill="#F1E05A"/>
+  <rect x="567.8" y="0" width="51.9" height="14" rx="0" fill="#3572A5"/>
+  <rect x="619.7" y="0" width="27.8" height="14" rx="0" fill="#00ADD8"/>
+  <rect x="647.4" y="0" width="26.7" height="14" rx="0" fill="#3178C6"/>
+  <rect x="674.1" y="0" width="8.5" height="14" rx="0" fill="#F05138"/>
+  <rect x="682.6" y="0" width="5.0" height="14" rx="0" fill="#F34B7D"/>
+  <rect x="687.6" y="0" width="4.5" height="14" rx="0 7 7 0" fill="#B07219"/>
   <circle cx="6.0" cy="40" r="6" fill="#DEA584"/>
-  <text x="20.0" y="45" class="l">Rust <tspan fill="#6e7681">65.2%</tspan></text>
+  <text x="20.0" y="45" class="l">Rust <tspan fill="#6e7681">64.2%</tspan></text>
   <circle cx="358.0" cy="40" r="6" fill="#F1E05A"/>
-  <text x="372.0" y="45" class="l">JavaScript <tspan fill="#6e7681">16.7%</tspan></text>
+  <text x="372.0" y="45" class="l">JavaScript <tspan fill="#6e7681">16.5%</tspan></text>
   <circle cx="6.0" cy="70" r="6" fill="#3572A5"/>
-  <text x="20.0" y="75" class="l">Python <tspan fill="#6e7681">6.0%</tspan></text>
+  <text x="20.0" y="75" class="l">Python <tspan fill="#6e7681">7.4%</tspan></text>
   <circle cx="358.0" cy="70" r="6" fill="#00ADD8"/>
-  <text x="372.0" y="75" class="l">Go <tspan fill="#6e7681">4.0%</tspan></text>
+  <text x="372.0" y="75" class="l">Go <tspan fill="#6e7681">3.9%</tspan></text>
   <circle cx="6.0" cy="100" r="6" fill="#3178C6"/>
   <text x="20.0" y="105" class="l">TypeScript <tspan fill="#6e7681">3.8%</tspan></text>
   <circle cx="358.0" cy="100" r="6" fill="#F05138"/>
